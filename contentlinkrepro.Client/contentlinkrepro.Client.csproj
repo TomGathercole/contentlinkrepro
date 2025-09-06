@@ -12,4 +12,9 @@
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="9.0.8" />
   </ItemGroup>
 
+
+  <ItemGroup>
+    <Content Include="css/customstyles.css" Link="wwwroot/customstyles.css" />
+  </ItemGroup>
+  
 </Project>
