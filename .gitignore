@@ -264,3 +264,5 @@ ION/src/ION.WebMS/Scripts/dist/**/*
 ION/src/ION.WebMS/Content/css/dist/**/*
 
 Inflo.CroqDb.Console/reference/**
+
+.vscode
